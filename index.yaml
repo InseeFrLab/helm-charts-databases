@@ -8362,6 +8362,20 @@ entries:
     version: 0.0.1
   postgresql-cnpg:
   - apiVersion: v2
+    created: "2026-12-23T21:11:08.531010744Z"
+    description: An object-relational database management system, a database server.
+    digest: c77a2c5cc7fb0aac775545479aaafa314f23a2101f102eb1e8f6f75986ab07e9
+    home: https://www.postgresql.org/
+    icon: https://minio.lab.sspcloud.fr/projet-onyxia/assets/servicesImg/post.png
+    keywords:
+    - SQL
+    - Database
+    name: postgresql-cnpg
+    type: application
+    urls:
+    - https://github.com/InseeFrLab/helm-charts-databases/releases/download/postgresql-cnpg-0.6.0/postgresql-cnpg-0.6.0.tgz
+    version: 0.6.0
+  - apiVersion: v2
     created: "2026-10-26T10:27:33.180746935Z"
     description: An object-relational database management system, a database server.
     digest: c8d215ac67240cd55cfcce220b0c78c6d9007ea0552e44a05b49b798dffec792
@@ -10118,4 +10132,4 @@ entries:
     urls:
     - https://github.com/InseeFrLab/helm-charts-databases/releases/download/trino-0.0.1/trino-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-23T17:23:36.025376065Z"
+generated: "2026-12-23T21:11:08.531353836Z"
