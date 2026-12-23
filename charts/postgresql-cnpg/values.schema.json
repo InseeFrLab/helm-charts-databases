@@ -29,6 +29,7 @@
                     "title": "Version",
                     "type": "string",
                     "listEnum": [
+                        "19",
                         "18",
                         "17",
                         "16",
@@ -36,7 +37,7 @@
                         "14",
                         "13"
                     ],
-                    "default": "18"
+                    "default": "19"
                 }
             }
         },
